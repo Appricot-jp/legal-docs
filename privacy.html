@@ -61,7 +61,7 @@
   <li><strong>Google LLC(Gemini API)</strong> — 音声の音響的観察・ジャンル判定・改善ポイント提示の生成。判定結果は当方バックエンドが受け取り、ユーザー端末に返します。</li>
   <li><strong>OpenAI, L.L.C.</strong> — Gemini を経由しないルートを当方の運用判断で利用する場合があります。利用条件は Gemini と同等(都度処理、保存なし)。</li>
   <li><strong>Apple Inc.</strong> — StoreKit による購入処理および購入状態の確認。</li>
-  <li><strong>Google AdMob</strong> — 広告配信(Free 利用時のみ)。AdMob はトラッキング目的の広告 ID を要求しません(本アプリでは <code>NSPrivacyTracking = false</code>、トラッキングドメインは登録していません)。</li>
+  <li><strong>Google AdMob</strong> — 広告配信(Free 利用時、および Pro 月/日上限到達後の追加分析時のみ。Pro 通常枠の利用中は表示しません)。本アプリは ATT(App Tracking Transparency)プロンプトを表示せず、<strong>IDFA(広告識別子)を取得しません</strong>。広告計測は SKAdNetwork のみを利用し、ユーザーを跨いだ追跡(クロスアプリ / クロスサイトのトラッキング)は行いません。Google Mobile Ads SDK は端末ベンダー識別(IDFV)・広告表示/クリック・SDK 診断ログを収集する場合がありますが、いずれも当方が保有するユーザー識別子と紐付けません(<code>NSPrivacyTracking = false</code>)。</li>
 </ul>
 <p>各社のプライバシーポリシーが別途適用されます。</p>
 
